@@ -1002,6 +1002,94 @@
     }
   },
   {
+    "id": "FED_2026-06-17",
+    "bank": "FED",
+    "country": "US",
+    "meeting_date": "2026-06-17",
+    "decision": "hold",
+    "rate_before": null,
+    "rate_after": 3.75,
+    "change_bps": 0,
+    "target_rate_name": "federal funds target (upper)",
+    "statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+    "cited_indicators": {},
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+      "source_name": "Federal Reserve",
+      "scraped_at": "2026-12-05T02:46:07+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:c9a2c1b7216fab1097a35a56e9b8cd9b246b1b71c8ae48b3541be118131899ca",
+      "parser": "fed.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "FED_2026-07-29",
+    "bank": "FED",
+    "country": "US",
+    "meeting_date": "2026-07-29",
+    "decision": "hold",
+    "rate_before": null,
+    "rate_after": 3.75,
+    "change_bps": 0,
+    "target_rate_name": "federal funds target (upper)",
+    "statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+    "cited_indicators": {},
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+      "source_name": "Federal Reserve",
+      "scraped_at": "2026-12-05T02:46:07+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:260e522a91642f9c31a54823560d966fa0db68a7eb748d15553ac5aee1ef34bd",
+      "parser": "fed.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "FED_2026-09-16",
+    "bank": "FED",
+    "country": "US",
+    "meeting_date": "2026-09-16",
+    "decision": "raise",
+    "rate_before": null,
+    "rate_after": 4.0,
+    "change_bps": null,
+    "target_rate_name": "federal funds target (upper)",
+    "statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+    "cited_indicators": {},
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+      "source_name": "Federal Reserve",
+      "scraped_at": "2026-12-05T02:46:07+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:dc52856caa87a7de5754fe50dedb659b62e595deef35ea5e26a4747ddbb427d7",
+      "parser": "fed.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "FED_2026-10-28",
+    "bank": "FED",
+    "country": "US",
+    "meeting_date": "2026-10-28",
+    "decision": "hold",
+    "rate_before": null,
+    "rate_after": 4.0,
+    "change_bps": 0,
+    "target_rate_name": "federal funds target (upper)",
+    "statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "cited_indicators": {},
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "source_name": "Federal Reserve",
+      "scraped_at": "2026-12-05T02:46:07+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:766fcecf030aa0dd14b84fa711742231904d9b8df39d6636ed4268067d125232",
+      "parser": "fed.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
     "id": "RBA_2022-07-05",
     "bank": "RBA",
     "country": "AU",
@@ -1758,6 +1846,94 @@
       "scraped_at": "2026-06-01T05:46:01+00:00",
       "ingest_method": "scraper",
       "content_hash": "sha256:083a7ce4cc3c0417fc79d278ff1e38ede824b5ba473eb1e01dbe9bb4a2a42ec4",
+      "parser": "rba.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "RBA_2026-06-16",
+    "bank": "RBA",
+    "country": "AU",
+    "meeting_date": "2026-06-16",
+    "decision": "hold",
+    "rate_before": null,
+    "rate_after": 4.35,
+    "change_bps": 0,
+    "target_rate_name": "cash rate",
+    "statement_url": "https://www.rba.gov.au/media-releases/2026/mr-26-15.html",
+    "cited_indicators": {},
+    "provenance": {
+      "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-15.html",
+      "source_name": "RBA",
+      "scraped_at": "2026-12-05T02:46:01+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:0f621a26abbfbf4a5e4b1358f75966099b8223659ac0239f3757a96c13061162",
+      "parser": "rba.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "RBA_2026-08-11",
+    "bank": "RBA",
+    "country": "AU",
+    "meeting_date": "2026-08-11",
+    "decision": "hold",
+    "rate_before": null,
+    "rate_after": 4.35,
+    "change_bps": 0,
+    "target_rate_name": "cash rate",
+    "statement_url": "https://www.rba.gov.au/media-releases/2026/mr-26-19.html",
+    "cited_indicators": {},
+    "provenance": {
+      "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-19.html",
+      "source_name": "RBA",
+      "scraped_at": "2026-12-05T02:46:02+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:a2f11d1569b215933794d6f6307f3e69cbb9f3e28ed47110418400da1963af66",
+      "parser": "rba.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "RBA_2026-09-29",
+    "bank": "RBA",
+    "country": "AU",
+    "meeting_date": "2026-09-29",
+    "decision": "raise",
+    "rate_before": 4.35,
+    "rate_after": 4.6,
+    "change_bps": 25,
+    "target_rate_name": "cash rate",
+    "statement_url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
+    "cited_indicators": {},
+    "provenance": {
+      "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
+      "source_name": "RBA",
+      "scraped_at": "2026-12-05T02:46:05+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:30816b5a897028a16d669d0f44bb928aeb195d6d30670b95b1485edf9caf7eb5",
+      "parser": "rba.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "RBA_2026-11-03",
+    "bank": "RBA",
+    "country": "AU",
+    "meeting_date": "2026-11-03",
+    "decision": "raise",
+    "rate_before": 4.6,
+    "rate_after": 4.85,
+    "change_bps": 25,
+    "target_rate_name": "cash rate",
+    "statement_url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
+    "cited_indicators": {},
+    "provenance": {
+      "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
+      "source_name": "RBA",
+      "scraped_at": "2026-12-05T02:46:06+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:50622181735ffe8248d453b1fe802286daf54b5306dc2b53961a97e50e02bbae",
       "parser": "rba.py",
       "parser_version": "0.1.0"
     }
