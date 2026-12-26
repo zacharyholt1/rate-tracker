@@ -3266,6 +3266,512 @@
     }
   },
   {
+    "id": "fomc_2026-06-17_US_pce_2026",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-06-17",
+    "statement_excerpt": "FOMC median projection: pce of 2.0% for 2026.",
+    "prediction": {
+      "indicator": "pce",
+      "target_period": "2026",
+      "value": 2.0
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:10ab5f49d8d99980cc805d860844e5841dfddfbb8961dcc1aef25ea24af269b0",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-06-17_US_pce_2027",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-06-17",
+    "statement_excerpt": "FOMC median projection: pce of 3.6% for 2027.",
+    "prediction": {
+      "indicator": "pce",
+      "target_period": "2027",
+      "value": 3.6
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:10ab5f49d8d99980cc805d860844e5841dfddfbb8961dcc1aef25ea24af269b0",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-06-17_US_pce_2028",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-06-17",
+    "statement_excerpt": "FOMC median projection: pce of 2.3% for 2028.",
+    "prediction": {
+      "indicator": "pce",
+      "target_period": "2028",
+      "value": 2.3
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:10ab5f49d8d99980cc805d860844e5841dfddfbb8961dcc1aef25ea24af269b0",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-06-17_US_unemployment_2026",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-06-17",
+    "statement_excerpt": "FOMC median projection: unemployment of 4.2% for 2026.",
+    "prediction": {
+      "indicator": "unemployment",
+      "target_period": "2026",
+      "value": 4.2
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:10ab5f49d8d99980cc805d860844e5841dfddfbb8961dcc1aef25ea24af269b0",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-06-17_US_unemployment_2027",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-06-17",
+    "statement_excerpt": "FOMC median projection: unemployment of 4.3% for 2027.",
+    "prediction": {
+      "indicator": "unemployment",
+      "target_period": "2027",
+      "value": 4.3
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:10ab5f49d8d99980cc805d860844e5841dfddfbb8961dcc1aef25ea24af269b0",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-06-17_US_unemployment_2028",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-06-17",
+    "statement_excerpt": "FOMC median projection: unemployment of 4.3% for 2028.",
+    "prediction": {
+      "indicator": "unemployment",
+      "target_period": "2028",
+      "value": 4.3
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:10ab5f49d8d99980cc805d860844e5841dfddfbb8961dcc1aef25ea24af269b0",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-09-16_US_pce_2026",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-09-16",
+    "statement_excerpt": "FOMC median projection: pce of 2.0% for 2026.",
+    "prediction": {
+      "indicator": "pce",
+      "target_period": "2026",
+      "value": 2.0
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:cda031f93c334807ec21f1acb189fec14ebbd2a502f5ae9f044d30346094f085",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-09-16_US_pce_2027",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-09-16",
+    "statement_excerpt": "FOMC median projection: pce of 3.7% for 2027.",
+    "prediction": {
+      "indicator": "pce",
+      "target_period": "2027",
+      "value": 3.7
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:cda031f93c334807ec21f1acb189fec14ebbd2a502f5ae9f044d30346094f085",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-09-16_US_pce_2028",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-09-16",
+    "statement_excerpt": "FOMC median projection: pce of 2.3% for 2028.",
+    "prediction": {
+      "indicator": "pce",
+      "target_period": "2028",
+      "value": 2.3
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:cda031f93c334807ec21f1acb189fec14ebbd2a502f5ae9f044d30346094f085",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-09-16_US_pce_2029",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-09-16",
+    "statement_excerpt": "FOMC median projection: pce of 2.1% for 2029.",
+    "prediction": {
+      "indicator": "pce",
+      "target_period": "2029",
+      "value": 2.1
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:cda031f93c334807ec21f1acb189fec14ebbd2a502f5ae9f044d30346094f085",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-09-16_US_unemployment_2026",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-09-16",
+    "statement_excerpt": "FOMC median projection: unemployment of 4.2% for 2026.",
+    "prediction": {
+      "indicator": "unemployment",
+      "target_period": "2026",
+      "value": 4.2
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:cda031f93c334807ec21f1acb189fec14ebbd2a502f5ae9f044d30346094f085",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-09-16_US_unemployment_2027",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-09-16",
+    "statement_excerpt": "FOMC median projection: unemployment of 4.1% for 2027.",
+    "prediction": {
+      "indicator": "unemployment",
+      "target_period": "2027",
+      "value": 4.1
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:cda031f93c334807ec21f1acb189fec14ebbd2a502f5ae9f044d30346094f085",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-09-16_US_unemployment_2028",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-09-16",
+    "statement_excerpt": "FOMC median projection: unemployment of 4.1% for 2028.",
+    "prediction": {
+      "indicator": "unemployment",
+      "target_period": "2028",
+      "value": 4.1
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:cda031f93c334807ec21f1acb189fec14ebbd2a502f5ae9f044d30346094f085",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-09-16_US_unemployment_2029",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-09-16",
+    "statement_excerpt": "FOMC median projection: unemployment of 4.1% for 2029.",
+    "prediction": {
+      "indicator": "unemployment",
+      "target_period": "2029",
+      "value": 4.1
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:31+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:cda031f93c334807ec21f1acb189fec14ebbd2a502f5ae9f044d30346094f085",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-12-09_US_pce_2026",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-12-09",
+    "statement_excerpt": "FOMC median projection: pce of 2.0% for 2026.",
+    "prediction": {
+      "indicator": "pce",
+      "target_period": "2026",
+      "value": 2.0
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:32+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:eb220cd140155092c209cac7766433f632b359a14a74e20c880eb957ed1c09cc",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-12-09_US_pce_2027",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-12-09",
+    "statement_excerpt": "FOMC median projection: pce of 3.7% for 2027.",
+    "prediction": {
+      "indicator": "pce",
+      "target_period": "2027",
+      "value": 3.7
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:32+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:eb220cd140155092c209cac7766433f632b359a14a74e20c880eb957ed1c09cc",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-12-09_US_pce_2028",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-12-09",
+    "statement_excerpt": "FOMC median projection: pce of 2.4% for 2028.",
+    "prediction": {
+      "indicator": "pce",
+      "target_period": "2028",
+      "value": 2.4
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:32+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:eb220cd140155092c209cac7766433f632b359a14a74e20c880eb957ed1c09cc",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-12-09_US_pce_2029",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-12-09",
+    "statement_excerpt": "FOMC median projection: pce of 2.2% for 2029.",
+    "prediction": {
+      "indicator": "pce",
+      "target_period": "2029",
+      "value": 2.2
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:32+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:eb220cd140155092c209cac7766433f632b359a14a74e20c880eb957ed1c09cc",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-12-09_US_unemployment_2026",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-12-09",
+    "statement_excerpt": "FOMC median projection: unemployment of 4.2% for 2026.",
+    "prediction": {
+      "indicator": "unemployment",
+      "target_period": "2026",
+      "value": 4.2
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:32+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:eb220cd140155092c209cac7766433f632b359a14a74e20c880eb957ed1c09cc",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-12-09_US_unemployment_2027",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-12-09",
+    "statement_excerpt": "FOMC median projection: unemployment of 4.1% for 2027.",
+    "prediction": {
+      "indicator": "unemployment",
+      "target_period": "2027",
+      "value": 4.1
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:32+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:eb220cd140155092c209cac7766433f632b359a14a74e20c880eb957ed1c09cc",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-12-09_US_unemployment_2028",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-12-09",
+    "statement_excerpt": "FOMC median projection: unemployment of 4.2% for 2028.",
+    "prediction": {
+      "indicator": "unemployment",
+      "target_period": "2028",
+      "value": 4.2
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:32+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:eb220cd140155092c209cac7766433f632b359a14a74e20c880eb957ed1c09cc",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
+    "id": "fomc_2026-12-09_US_unemployment_2029",
+    "forecaster_id": "fomc",
+    "country": "US",
+    "bank": null,
+    "forecast_type": "indicator",
+    "published_at": "2026-12-09",
+    "statement_excerpt": "FOMC median projection: unemployment of 4.2% for 2029.",
+    "prediction": {
+      "indicator": "unemployment",
+      "target_period": "2029",
+      "value": 4.2
+    },
+    "provenance": {
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "source_name": "Federal Reserve (SEP)",
+      "scraped_at": "2026-12-26T00:55:32+00:00",
+      "ingest_method": "scraper",
+      "content_hash": "sha256:eb220cd140155092c209cac7766433f632b359a14a74e20c880eb957ed1c09cc",
+      "parser": "sep.py",
+      "parser_version": "0.1.0"
+    }
+  },
+  {
     "id": "goldman_sachs_2024-12-15_US_cpi_2025-01",
     "forecaster_id": "goldman_sachs",
     "country": "US",
